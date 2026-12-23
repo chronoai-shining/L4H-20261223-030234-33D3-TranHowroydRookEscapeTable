@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-030234-33D3-TranHowroydRookEscapeTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "54c5ee94faf6e501be27b86ee778eb7f5939ec227e4c4d34edd7c05635bdb79b",
+      "source": {
+        "revision": "429e3a9651b2f45c45cbd30db0825c7dd3461de3",
+        "path": "README.md",
+        "sha256": "70d86426ebbc79e1f43bc3aeef00c846338fac06aaa001328b1e78d72edc59dd",
+        "authors": [
+          "Nicholas Tran",
+          "Andrew Howroyd"
+        ],
+        "locator": "OEIS A335445, revision 70, line 2, terms one through sixteen, lines 3 to 12 and 19 to 26, rules and example boards, line 31, extension credit",
+        "prior_credit": "Nicholas Tran reported the first eight maxima. Andrew Howroyd supplied entries nine through sixteen in November 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Place at most one rook per square of an $n\\times n$ board. Test each rook separately, keeping every other rook fixed. It must be able to reach a boundary square by steps to empty squares sharing a side. Turns are allowed. A rook already on the boundary can leave at once. Write $a(n)$ for the largest possible number of rooks.\n\nThe recorded values of $a(1),\\ldots,a(16)$ in order are\n$$(1,4,8,13,21,28,37,50,60,73,91,104,121,144,160,181).$$\nThe full board is valid for $n=2$ and invalid for $n=3$. In the latter case emptying just the center is optimal. At $n=4$ an optimal board leaves only $(2,4),(3,1),(3,2)$ empty, counting rows from the top and columns from the left starting at one.",
+          "title": "Rook escape maxima on square boards of sides one through sixteen",
+          "value": "The table specifies exact finite maxima and checks the four diagrams against the same exit rule."
+        },
+        "zh": {
+          "statement": "在 $n\\times n$ 棋盘上，每格至多放一个车。逐个检查每个车，检查时其余车都不动。被检查的车必须能每步走到一个共边的空格，经过若干步到达边界。途中允许转弯，原本就在边界上的车可以直接离开。记可放置的车数的最大值为 $a(n)$。\n\n原文依次记录 $a(1),\\ldots,a(16)$ 为\n$$(1,4,8,13,21,28,37,50,60,73,91,104,121,144,160,181)$$\n二阶棋盘可以放满，三阶棋盘放满则不合格，只空出中心即可达到最大值。四阶棋盘从上到下、从左到右编号，行列均从 $1$ 开始。只空出 $(2,4),(3,1),(3,2)$ 三格即可达到最大值。",
+          "title": "一至十六阶棋盘上能单独离开的车的最大数量表",
+          "value": "原表记录有限范围的精确最大值，并列出同一出界规则下四张示意图的判定。"
+        }
+      }
+    }
+  }
 }
