@@ -1,0 +1,6 @@
+'RookEscapeEvidence.source_table_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RookEscapeEvidence.legal_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RookEscapeEvidence.side_three_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RookEscapeEvidence.side_four_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RookEscapeEvidence.invalid_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RookEscapeEvidence.initial_exact_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
